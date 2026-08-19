@@ -1,0 +1,14 @@
+{
+  "name": "dot-skills",
+  "owner": {
+    "name": "shizonic"
+  },
+  "description": "Stack-agnostic, feature-driven development workflow for Claude Code.",
+  "plugins": [
+    {
+      "name": "dot-skills",
+      "source": "./",
+      "description": "Stack-agnostic, feature-driven development workflow: PRD, feature specs, architecture, implementation, QA, and deployment."
+    }
+  ]
+}

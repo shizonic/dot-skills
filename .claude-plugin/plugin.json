@@ -1,0 +1,12 @@
+{
+  "name": "dot-skills",
+  "displayName": "dot-skills",
+  "version": "0.1.0",
+  "description": "Stack-agnostic, feature-driven development workflow: PRD, feature specs, architecture, implementation, QA, and deployment — with file-based feature tracking.",
+  "author": {
+    "name": "shizonic"
+  },
+  "repository": "https://github.com/shizonic/dot-skills",
+  "license": "MIT",
+  "keywords": ["workflow", "spec", "architecture", "qa", "deploy", "product"]
+}
